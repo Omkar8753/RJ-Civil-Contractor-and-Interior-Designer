@@ -1,0 +1,6 @@
+export type Palette = { id:string; name:string; description:string; colors:{name:string;hex:string}[]; materials:string[] }
+export const palettes: Palette[] = [
+  { id:'warm-brass', name:'Warm Brass & Ivory', description:'A welcoming neutral scheme balanced with soft metallic accents.', colors:[{name:'Ivory',hex:'#FAF6EE'},{name:'Sand',hex:'#E8DCC4'},{name:'Brass',hex:'#B08A46'},{name:'Charcoal',hex:'#1F1D1A'}], materials:['Ivory textured wall finish','Brushed brass accents','Natural wood veneer','Honed stone'] },
+  { id:'sage-terracotta', name:'Sage & Terracotta', description:'Earth-led tones that bring warmth and calm to living spaces.', colors:[{name:'Sage',hex:'#9BA58F'},{name:'Ivory',hex:'#F4EDDF'},{name:'Terracotta',hex:'#B86F52'},{name:'Deep Earth',hex:'#575148'}], materials:['Matte sage paint','Terracotta tiles','Oak veneer','Linen fabric'] },
+  { id:'slate-champagne', name:'Slate & Champagne', description:'A composed contemporary palette with subtle champagne highlights.', colors:[{name:'Slate',hex:'#697078'},{name:'Champagne',hex:'#D9C6A3'},{name:'Ivory',hex:'#FFFDF8'},{name:'Graphite',hex:'#343330'}], materials:['Slate-finish stone','Champagne metal','Grey textured laminate','Fluted wood'] },
+]
